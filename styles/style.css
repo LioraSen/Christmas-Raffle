@@ -1,0 +1,54 @@
+@charset "utf-8";
+
+body {
+    background-color: #F9F5ED;
+    font-family: "Playfair Display", serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem;
+}
+
+.logo {
+    width: 50px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    margin-left: 1rem;
+}
+
+/* kv */
+
+.kv {
+    display: flex;
+    justify-content: center;
+}
+
+.kv-box {
+    width: 80%;
+    height: 70vh;
+    background-color: #701C30;
+    border-radius: 30px;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.ttl-container {
+    color: #F5DED8;
+    padding: 20px;
+}
+
+.ttl-container h2 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.ttl-container h3 {
+    margin-top: 1.5rem;
+}
