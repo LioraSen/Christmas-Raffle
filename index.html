@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" type="text/css" />
 </head>
 <body>
 
@@ -21,7 +22,7 @@
 
     <main>
         <section class="kv">
-            <div class="kv-box">
+            <div class="kv-container">
                 <div class="ttl-container">
                     <h2>クリスマスの <br>
                     プレゼント抽選会</h2>
@@ -29,10 +30,68 @@
                     どの贈りものが当たるかな？</h3>
                 </div>
                 <div class="kv-img">
-                    <img src="./image/christmas_tree_present.png" alt="christmas_tree" class="tree">
+                    <img src="./image/christmas_tree.PNG" alt="christmas_tree" class="tree">
                 </div>
             </div>
             
+        </section>
+
+        <section class="raffle">
+            <div class="raffle-container">
+                <div class="raffle-ttl">
+                    <h2>プレゼントを引こう</h2>
+                    <p>用意したプレゼントに１番から番号をつけてね。</p>
+                </div>
+
+                <div class="raffle-main-container">
+                    <div class="raffle-value-container">
+                        <h3>プレゼントの数</h3>
+                        <p>用意したプレゼントの数を入力</p>
+
+                        <div class="quantity-selector">
+                            <!-- 数を減らす -->
+                            <button type="button" class="quantity-btn quantity-minus">
+                                −
+                            </button>
+
+                            <!-- 数量 -->
+                            <input
+                                type="number"
+                                class="quantity-input"
+                                name="quantity"
+                                value="8"
+                                min="1"
+                                max="99"
+                                step="1"
+                                aria-label="商品數量">
+
+                                <!-- 数を増える -->
+                                <button type="button" class="quantity-btn quantity-plus">
+                                    +
+                                </button>
+                        </div>
+
+                        <p>1〜99個まで入力できます。</p>
+                        <button class="raffle-btn">
+                        <i class="fa-solid fa-star icon-color"></i>抽選する</button>
+                    </div>
+
+                    <div class="raffle-anime">
+                        <h3>どのプレゼントが出るかな？</h3>
+                        <div class="raffle-img-container">
+                            <img src="./image/gift02.png" alt="ギフト" class="box01">
+                            <img src="./image/gift05.png" alt="ギフト" class="box02">
+                            <img src="./image/gift07.png" alt="ギフト" class="box03">
+                        </div>
+                        <p>「抽選する」を押すと、プレゼントが動き出します。</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="resume">
+
         </section>
     </main>
     

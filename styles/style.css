@@ -27,11 +27,12 @@ header h1 {
     justify-content: center;
 }
 
-.kv-box {
+.kv-container {
     width: 80%;
     height: 70vh;
     background-color: #701C30;
     border-radius: 30px;
+    margin-top: 2rem;
 
     display: flex;
     flex-wrap: wrap;
@@ -51,4 +52,107 @@ header h1 {
 
 .ttl-container h3 {
     margin-top: 1.5rem;
+}
+
+.kv-img {
+    width: 400px;
+}
+
+/* raffle */
+.raffle {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 2rem;
+}
+
+.raffle-container {
+    border: 1px solid #333;
+    
+    width: 80%;
+}
+
+.raffle-ttl {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.raffle-ttl h2 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.raffle-ttl p {
+    font-size: 0.8rem;
+    color: #6F6057;
+}
+
+.icon-color {
+    color: #F8DEAD;
+}
+
+.raffle-main-container {
+    width: 450px;
+    display: flex;
+    justify-content: space-around;
+
+    margin-top: 1rem;
+
+    background-color: #FFFCF6;
+}
+
+.raffle-anime {
+    width: 800px;
+    background-color: #E5EDE2;
+}
+
+.raffle-img-container {
+    width: 150px;
+}
+
+/* quantity-selector */
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 400px;
+  height: 60px;
+  background-color: white;
+
+  padding: 5px;
+  border: 1px solid #d8d2c5;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+.quantity-btn {
+  width: 48px;
+  height: 48px;
+
+  border: none;
+  border-radius: 12px;
+
+  background-color: #f3f0e9;
+  color: #5c5148;
+
+  font-size: 24px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.quantity-input {
+  width: 80px;
+
+  border: none;
+  outline: none;
+  background: transparent;
+
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
 }
