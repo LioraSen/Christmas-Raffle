@@ -67,8 +67,6 @@ header h1 {
 }
 
 .raffle-container {
-    border: 1px solid #333;
-    
     width: 80%;
 }
 
@@ -88,42 +86,69 @@ header h1 {
 .raffle-ttl p {
     font-size: 0.8rem;
     color: #6F6057;
+    font-family: Noto Sans JP;
 }
 
-.icon-color {
-    color: #F8DEAD;
-}
+/* raffle01 */
 
 .raffle-main-container {
     display: flex;
     justify-content: space-around;
+    margin-top: 1rem;
 }
 
 .raffle-value-container {
-    width: 450px;
-    flex: 1 1 450px;
+    width: 300px;
+    height: 350px;
+    flex: 1 1 300px;
 
     display: flex;
     flex-direction: column;
-    margin-top: 1rem;
+    justify-content: center;
 
     background-color: #FFFCF6;
+    border: 1px solid #E7DAC9;
     border-radius: 30px;
-    padding: 1rem;
+    padding: 1.5rem;
 }
 
-.raffle-anime {
-    width: 700px;
-    flex: 1 1 700px;
-    background-color: #E5EDE2;
-    border-radius: 30px;
-    padding: 1rem;
-
-    margin-left: 1rem;
+.raffle-value-container h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
 }
 
-.raffle-img-container {
-    width: 100px;
+.raffle-value-container h3::before {
+    content: "01";
+    font-size: 1rem;
+    font-weight: normal;
+    color: #872D45;
+
+    background-color: #F5E7DE;
+    border-radius: 20px;
+    padding: 0.5rem;
+    margin-right: 1rem;
+}
+
+.raffle-value-container p {
+    font-size: 0.9rem;
+    color: #6F6057;
+    font-family: Noto Sans JP;
+    margin: 1rem 0;
+}
+
+.raffle-btn {
+    width: 100%;
+    height: 60px;
+    background-color: #922E48;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.icon-color {
+    color: #F8DEAD;
+    margin-right: 0.5rem;
 }
 
 /* quantity-selector */
@@ -132,7 +157,7 @@ header h1 {
   align-items: center;
   justify-content: space-between;
 
-  width: 400px;
+  width: 100%;
   height: 60px;
   background-color: white;
 
@@ -168,4 +193,86 @@ header h1 {
   font-size: 20px;
   font-weight: bold;
   color: #333;
+}
+
+.quantity-input::-webkit-inner-spin-button,
+.quantity-input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* raffle02 */
+
+.raffle-anime {
+    width: 700px;
+    height: 350px;
+    flex: 1 1 700px;
+    background-color: #E5EDE2;
+    border-radius: 30px;
+    padding: 1.5rem;
+
+    margin-left: 1rem;
+}
+
+.raffle-img-container {
+    position: relative;
+
+    width: 360px;
+    height: 180px;
+
+    margin: 2rem auto;
+}
+
+.raffle-img-container img {
+    position: absolute;
+    object-fit: contain;
+    bottom: 0;
+}
+
+.box01 {
+    width: 200px;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    z-index: 3;
+}
+
+.box02 {
+    width: 120px;
+    left: 20px;
+    bottom: 10px;
+    z-index: 1;
+}
+
+.box03 {
+    width: 120px;
+    right: 20px;
+    bottom: 10px;
+    z-index: 2;
+}
+
+
+.raffle-anime h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #204B3B;
+}
+
+.raffle-anime h3::before {
+    content: "02";
+    font-size: 1rem;
+    font-weight: normal;
+    color: #204B3B;
+
+    background-color: #C9DACB;
+    border-radius: 20px;
+    padding: 0.5rem;
+    margin-right: 1rem;
+}
+
+.raffle-anime p {
+    font-size: 0.9rem;
+    color: #496757;
+    font-family: Noto Sans JP;
+    text-align: center;
 }
