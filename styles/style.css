@@ -29,7 +29,7 @@ header h1 {
 
 .kv-container {
     width: 80%;
-    height: 70vh;
+    min-height: 70vh;
     background-color: #701C30;
     border-radius: 30px;
     margin-top: 2rem;
@@ -56,6 +56,13 @@ header h1 {
 
 .kv-img {
     width: 400px;
+    max-width: 100%;
+}
+
+.kv-img img {
+    width: 100%;
+    height: auto;
+    display: block;
 }
 
 /* raffle */
@@ -86,7 +93,7 @@ header h1 {
 .raffle-ttl p {
     font-size: 0.8rem;
     color: #6F6057;
-    font-family: Noto Sans JP;
+    font-family: "Noto Sans JP";
 }
 
 /* raffle01 */
@@ -132,7 +139,7 @@ header h1 {
 .raffle-value-container p {
     font-size: 0.9rem;
     color: #6F6057;
-    font-family: Noto Sans JP;
+    font-family: "Noto Sans JP";
     margin: 1rem 0;
 }
 
@@ -144,6 +151,7 @@ header h1 {
     color: white;
     font-weight: bold;
     text-align: center;
+    margin-top: 1.5rem;
 }
 
 .icon-color {
@@ -273,6 +281,107 @@ header h1 {
 .raffle-anime p {
     font-size: 0.9rem;
     color: #496757;
-    font-family: Noto Sans JP;
+    font-family: "Noto Sans JP";
     text-align: center;
+}
+
+/* result */
+.result {
+    width: 80%;
+    height: 20vh;
+    background-color: #F8EBD8;
+    border: 1px solid #E8D6B9;
+    border-radius: 30px;
+
+    padding: 1.5rem;
+    margin: 2rem auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* result left */
+
+.result-ttl h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.result-ttl h3::before {
+    content: "03";
+    font-size: 1rem;
+    font-weight: normal;
+    color: #872D45;
+
+    background-color: #F2DFCD;
+    border-radius: 20px;
+    padding: 0.5rem;
+    margin-right: 1rem;
+}
+
+.result-ttl p {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #6F6057;
+    font-family: "Noto Sans JP";
+}
+
+/* result right */
+.result-right {
+    width: 350px;
+    height: 100px;
+    background-color: #FFF9EF;
+    border: 1px solid #E9D8BD;
+    border-radius: 10px;
+    padding: 1.5rem;
+
+    display: flex;
+}
+
+.result-number {
+    width: 70px;
+    height: 60px;
+    color: #FFF9EF;
+    background-color: #922E48;
+    border-radius: 10px;
+
+    font-size: 3rem;
+    text-align: center;
+}
+
+.right-context {
+    margin-left: 1rem;
+}
+
+.right-context h4 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.right-context p {
+    font-size: 0.9rem;
+    font-family: "Noto Sans JP";
+    margin-top: 0.5rem;
+}
+
+/* Responsive */
+@media screen and (max-width: 1124px) {
+    .kv-img img {
+        width: 80%;
+    }
+
+    .raffle-main-container {
+        display: block;
+    }
+
+    .raffle-value-container {
+        width: 100%;
+    }
+
+    .raffle-anime {
+        width: 100%;
+        margin-top: 2rem;
+        margin-left: 0;
+    }
 }
