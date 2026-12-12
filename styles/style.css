@@ -95,22 +95,35 @@ header h1 {
 }
 
 .raffle-main-container {
-    width: 450px;
     display: flex;
     justify-content: space-around;
+}
 
+.raffle-value-container {
+    width: 450px;
+    flex: 1 1 450px;
+
+    display: flex;
+    flex-direction: column;
     margin-top: 1rem;
 
     background-color: #FFFCF6;
+    border-radius: 30px;
+    padding: 1rem;
 }
 
 .raffle-anime {
-    width: 800px;
+    width: 700px;
+    flex: 1 1 700px;
     background-color: #E5EDE2;
+    border-radius: 30px;
+    padding: 1rem;
+
+    margin-left: 1rem;
 }
 
 .raffle-img-container {
-    width: 150px;
+    width: 100px;
 }
 
 /* quantity-selector */
