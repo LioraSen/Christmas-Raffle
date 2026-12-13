@@ -385,3 +385,97 @@ header h1 {
         margin-left: 0;
     }
 }
+
+/* animation */
+.box01 {
+  animation: poyoyon1 2.5s infinite;
+  opacity: 1;
+}
+@keyframes poyoyon1 {
+  0%, 40% {
+    transform: translateX(-50%) skew(0deg, 0deg);
+  }
+  5% {
+    transform: translateX(-50%) skew(5deg, 5deg);
+  }
+  10% {
+    transform: translateX(-50%) skew(-4deg, -4deg);
+  }
+  15% {
+    transform: translateX(-50%) skew(3deg, 3deg);
+  }
+  20% {
+    transform: translateX(-50%) skew(-2deg, -2deg);
+  }
+  25% {
+    transform: translateX(-50%) skew(1deg, 1deg);
+  }
+  30% {
+    transform: translateX(-50%) skew(-0.6deg, -0.6deg);
+  }
+  35% {
+    transform: translateX(-50%) skew(0.3deg, 0.3deg);
+  }
+}
+
+.box02 {
+  animation: poyoyon2 3s infinite;
+  opacity: 1;
+}
+@keyframes poyoyon2 {
+  0%, 50% {
+    transform: skew(0deg, 0deg);
+  }
+  10% {
+    transform: skew(5deg, 5deg);
+  }
+  20% {
+    transform: skew(-4deg, -4deg);
+  }
+  25% {
+    transform: skew(3deg, 3deg);
+  }
+  30% {
+    transform: skew(-2deg, -2deg);
+  }
+  35% {
+    transform: skew(1deg, 1deg);
+  }
+  40% {
+    transform: skew(-0.6deg, -0.6deg);
+  }
+  50% {
+    transform: skew(0.3deg, 0.3deg);
+  }
+}
+
+.box03 {
+  animation: poyoyon3 3s infinite;
+  opacity: 1;
+}
+@keyframes poyoyon3 {
+  0%, 50% {
+    transform: skew(0deg, 0deg);
+  }
+  5% {
+    transform: skew(5deg, 5deg);
+  }
+  15% {
+    transform: skew(-4deg, -4deg);
+  }
+  20% {
+    transform: skew(3deg, 3deg);
+  }
+  30% {
+    transform: skew(-2deg, -2deg);
+  }
+  40% {
+    transform: skew(1deg, 1deg);
+  }
+  45% {
+    transform: skew(-0.6deg, -0.6deg);
+  }
+  50% {
+    transform: skew(0.3deg, 0.3deg);
+  }
+}
