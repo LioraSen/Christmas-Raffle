@@ -435,6 +435,7 @@ header h1 {
 
   .raffle-anime {
     height: auto;
+    margin-top: 0.8rem;
   }
 
   .raffle-anime h3 {
@@ -467,6 +468,7 @@ header h1 {
   .result {
     display: block;
     height: auto;
+    margin-top: 0.8rem;
   }
 
   .result-ttl h3 {
