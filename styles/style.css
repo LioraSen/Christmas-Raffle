@@ -386,6 +386,108 @@ header h1 {
     }
 }
 
+@media screen and (max-width: 400px) {
+  body p {
+    font-size: 0.8rem;
+  }
+  
+  .kv-container {
+    text-align: center;
+  }
+
+  .kv-img {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .kv-img img {
+    display: block;
+    width: 80%;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .ttl-container h2 {
+    font-size: 2rem;
+  }
+
+  .ttl-container h3 {
+    font-size: 0.8rem;
+  }
+
+  .raffle-ttl h2 {
+    font-size: 1.8rem;
+  }
+
+  .raffle-ttl p {
+    margin-top: 1rem;
+  }
+
+  .raffle-anime {
+    height: auto;
+  }
+
+  .raffle-anime h3 {
+    font-size: 1.5rem;
+  }
+
+  .box01 {
+    width: 120px;
+    left: 38%;
+    bottom: 0;
+    transform: translateX(-50%);
+    z-index: 3;
+}
+
+  .box02 {
+      width: 70px;
+      left: 20px;
+      bottom: 10px;
+      z-index: 1;
+  }
+
+  .box03 {
+      width: 70px;
+      left: 50%;
+      bottom: 10px;
+      z-index: 2;
+  }
+
+  .result {
+    display: block;
+    height: auto;
+  }
+
+  .result-ttl h3 {
+    font-size: 1.5rem;
+  }
+
+  .result-right {
+    width: 100%;
+    height: 100px;
+    padding: 1.5rem;
+    margin-top:1rem;
+    display: flex;
+}
+
+.result-number {
+    width: 50px;
+    height: 60px;
+}
+
+  .right-context {
+    margin-left: 10px;
+  }
+
+  .right-context h4 {
+    font-size: 1.3rem;
+  }
+
+}
+
+
 /* animation */
 .box01 {
   animation: poyoyon1 2.5s infinite;
