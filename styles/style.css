@@ -417,12 +417,20 @@ header h1 {
     font-size: 0.8rem;
   }
 
+  .raffle-ttl {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
   .raffle-ttl h2 {
     font-size: 1.8rem;
   }
 
   .raffle-ttl p {
     margin-top: 1rem;
+    text-align: center;
   }
 
   .raffle-anime {
@@ -431,6 +439,7 @@ header h1 {
 
   .raffle-anime h3 {
     font-size: 1.5rem;
+    line-height: 1.5;
   }
 
   .box01 {
