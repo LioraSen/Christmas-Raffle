@@ -435,7 +435,7 @@ header h1 {
 
   .box01 {
     width: 120px;
-    left: 38%;
+    left: 40%;
     bottom: 0;
     transform: translateX(-50%);
     z-index: 3;
@@ -443,7 +443,7 @@ header h1 {
 
   .box02 {
       width: 70px;
-      left: 20px;
+      left: 10%;
       bottom: 10px;
       z-index: 1;
   }
