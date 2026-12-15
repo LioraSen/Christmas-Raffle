@@ -37,11 +37,12 @@ quantityInput.addEventListener("input", () => {
 
 
 // 抽選
+let drawnNumbers = [];
 const raffleBtn = document.querySelector(".raffle-btn");
 const resultNumber = document.querySelector(".result-number");
 const resultTitle = document.querySelector(".right-context h4");
 
-// 抽選するをクリック
+// 抽選をクリック
 raffleBtn.addEventListener("click", () => {
     const quantity = Number(quantityInput.value);
     if (
@@ -54,18 +55,43 @@ raffleBtn.addEventListener("click", () => {
         return;
     }
 
-    const finalNumber = Math.floor(Math.random() * quantity) + 1;
+    // まだ当たっていない番号
+    const availableNumbers = [];
+    for (let i = 1; i <= quantity; i++) {
+        if (!drawnNumbers.includes(i)) {
+            availableNumbers.push(i);
+        }
+    }
+
+    if (availableNumbers.length === 0) {
+        alert("すべての番号が抽選されました！");
+        return;
+    }
+
+    const randomIndex = Math.floor(
+        Math.random() * availableNumbers.length
+    );
+    const finalNumber = availableNumbers[randomIndex];
     raffleBtn.disabled = true;
-    const animation = setInterval(() => {
-        const randomNumber = Math.floor(Math.random() * quantity) + 1;
-        resultNumber.textContent = randomNumber;
-    }, 30);
 
     // 数字動画
+    const animation = setInterval(() => {
+
+        const randomNumber = availableNumbers[
+            Math.floor(Math.random() * availableNumbers.length)
+        ];
+
+        resultNumber.textContent = randomNumber;
+
+    }, 30);
+
+    // 抽選結果を表示
     setTimeout(() => {
         clearInterval(animation);
         resultNumber.textContent = finalNumber;
         resultTitle.textContent = `${finalNumber}番のプレゼント`;
+
+        drawnNumbers.push(finalNumber);
         raffleBtn.disabled = false;
     }, 1000);
 
